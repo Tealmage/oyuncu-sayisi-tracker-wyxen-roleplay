@@ -8,7 +8,7 @@
     "online": false,
     "players": null,
     "max_players": 128,
-    "last_query": "2026-12-16T16:29:56.756724",
+    "last_query": "2026-12-16T23:10:27.988677",
     "last_successful_query": "2026-10-01T16:17:03.087886"
   },
   "players": {
@@ -5187,8 +5187,8 @@
     "timezone": "Europe/Istanbul",
     "polling_interval_minutes": 5,
     "first_run": null,
-    "total_queries": 3750,
-    "failed_queries": 1641
+    "total_queries": 3751,
+    "failed_queries": 1642
   },
-  "updated_at": "2026-12-16T16:29:56.756724"
+  "updated_at": "2026-12-16T23:10:27.988677"
 }
